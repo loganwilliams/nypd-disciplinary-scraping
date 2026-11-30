@@ -1710,7 +1710,7 @@
       },
       {
         "filterValue": "933110",
-        "value": "4"
+        "value": "2"
       },
       {}
     ]
@@ -4259,19 +4259,6 @@
       {
         "filterValue": "946787",
         "value": "1"
-      },
-      {}
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
-    "columns": [
-      {
-        "value": "11/24/2015 12:00:00 AM"
-      },
-      {
-        "filterValue": "951169",
-        "value": "5"
       },
       {}
     ]
