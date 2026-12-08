@@ -7053,7 +7053,7 @@
       },
       {
         "filterValue": "952504",
-        "value": "2"
+        "value": "4"
       },
       {}
     ]
@@ -18805,7 +18805,7 @@
       },
       {
         "filterValue": "952504",
-        "value": "2"
+        "value": "4"
       },
       {}
     ]
@@ -18857,6 +18857,19 @@
       },
       {
         "filterValue": "948705",
+        "value": "1"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "10/20/2024 12:00:00 AM"
+      },
+      {
+        "filterValue": "943750",
         "value": "1"
       },
       {}
