@@ -315,6 +315,19 @@
     "filterKey": "@TAXID",
     "columns": [
       {
+        "value": "6/1/2010 12:00:00 AM"
+      },
+      {
+        "filterValue": "946432",
+        "value": "2"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
         "value": "6/4/2010 12:00:00 AM"
       },
       {
@@ -7377,6 +7390,19 @@
         "value": "5/22/2017 12:00:00 AM"
       },
       {
+        "filterValue": "920019",
+        "value": "1"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "5/22/2017 12:00:00 AM"
+      },
+      {
         "filterValue": "941505",
         "value": "2"
       },
@@ -7716,19 +7742,6 @@
       },
       {
         "filterValue": "949000",
-        "value": "2"
-      },
-      {}
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
-    "columns": [
-      {
-        "value": "8/9/2017 12:00:00 AM"
-      },
-      {
-        "filterValue": "960331",
         "value": "2"
       },
       {}
@@ -9134,6 +9147,19 @@
       {
         "filterValue": "916672",
         "value": "1"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "5/24/2018 12:00:00 AM"
+      },
+      {
+        "filterValue": "920019",
+        "value": "2"
       },
       {}
     ]
@@ -12408,19 +12434,6 @@
         "value": "5/15/2020 12:00:00 AM"
       },
       {
-        "filterValue": "960331",
-        "value": "1"
-      },
-      {}
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
-    "columns": [
-      {
-        "value": "5/15/2020 12:00:00 AM"
-      },
-      {
         "filterValue": "966278",
         "value": "1"
       },
@@ -12696,6 +12709,19 @@
       {
         "filterValue": "940281",
         "value": "2"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "7/7/2020 12:00:00 AM"
+      },
+      {
+        "filterValue": "945001",
+        "value": "1"
       },
       {}
     ]
