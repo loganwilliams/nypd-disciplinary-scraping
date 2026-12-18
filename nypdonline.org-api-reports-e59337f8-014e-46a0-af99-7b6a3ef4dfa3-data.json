@@ -9574,6 +9574,19 @@
         "value": "10/12/2018 12:00:00 AM"
       },
       {
+        "filterValue": "958382",
+        "value": "4"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "10/12/2018 12:00:00 AM"
+      },
+      {
         "filterValue": "959539",
         "value": "2"
       },
