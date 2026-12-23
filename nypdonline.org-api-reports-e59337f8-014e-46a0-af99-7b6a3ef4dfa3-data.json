@@ -18177,6 +18177,19 @@
     "filterKey": "@TAXID",
     "columns": [
       {
+        "value": "10/8/2023 12:00:00 AM"
+      },
+      {
+        "filterValue": "938725",
+        "value": "6"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
         "value": "10/17/2023 12:00:00 AM"
       },
       {
@@ -18207,6 +18220,19 @@
       },
       {
         "filterValue": "941954",
+        "value": "2"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "11/10/2023 12:00:00 AM"
+      },
+      {
+        "filterValue": "962683",
         "value": "2"
       },
       {}
