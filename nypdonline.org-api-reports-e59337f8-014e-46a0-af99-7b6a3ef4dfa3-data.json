@@ -18827,6 +18827,19 @@
     "filterKey": "@TAXID",
     "columns": [
       {
+        "value": "10/20/2024 12:00:00 AM"
+      },
+      {
+        "filterValue": "949380",
+        "value": "3"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
         "value": "10/28/2024 12:00:00 AM"
       },
       {
