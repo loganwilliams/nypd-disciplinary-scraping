@@ -11391,19 +11391,6 @@
     "filterKey": "@TAXID",
     "columns": [
       {
-        "value": "9/12/2019 12:00:00 AM"
-      },
-      {
-        "filterValue": "929060",
-        "value": "6"
-      },
-      {}
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
-    "columns": [
-      {
         "value": "9/13/2019 12:00:00 AM"
       },
       {
@@ -18671,19 +18658,6 @@
     "filterKey": "@TAXID",
     "columns": [
       {
-        "value": "4/12/2024 12:00:00 AM"
-      },
-      {
-        "filterValue": "941333",
-        "value": "1"
-      },
-      {}
-    ]
-  },
-  {
-    "filterKey": "@TAXID",
-    "columns": [
-      {
         "value": "5/17/2024 12:00:00 AM"
       },
       {
@@ -18806,6 +18780,19 @@
       {
         "filterValue": "948705",
         "value": "1"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "10/16/2024 12:00:00 AM"
+      },
+      {
+        "filterValue": "954660",
+        "value": "2"
       },
       {}
     ]
