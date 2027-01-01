@@ -17361,6 +17361,19 @@
         "value": "3/8/2023 12:00:00 AM"
       },
       {
+        "filterValue": "947584",
+        "value": "2"
+      },
+      {}
+    ]
+  },
+  {
+    "filterKey": "@TAXID",
+    "columns": [
+      {
+        "value": "3/8/2023 12:00:00 AM"
+      },
+      {
         "filterValue": "954734",
         "value": "2"
       },
